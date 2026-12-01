@@ -131,11 +131,8 @@ header{
     height: 40rem;
 }
 
-.hero__content{}
 
-.hero_media{}
-
-.btn btn--primary{}
+/* CABEÇALHOS PADRONIZADOS DAS SEÇÕES */
 
 .section-header{
     text-align: center;
@@ -150,4 +147,17 @@ header{
     margin-bottom: 0.8rem;
 }
 
-.material-symbols-outlined{}
+.section-subtitle{
+    font-weight: 600;
+    font-size: var(--fs-md);
+    color: var(--color-secondary);
+    margin-bottom: 1.2rem;
+}
+
+.section-description{
+    font-size: var(--fs-base);
+    color: var(--color-text-muted);
+    line-height: 1.6;
+}
+
+
