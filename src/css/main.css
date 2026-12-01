@@ -1,5 +1,5 @@
 /* 1. Base, Reset e tokens do Design System */
-@import url(/src/css/design-system.css);
+@import url(./design-system.css);
 
 /* Estilos Globais, Estrutura CSS Grid e Responsividade */
-@import url(/src/css/global.css);
+@import url(./global.css);
